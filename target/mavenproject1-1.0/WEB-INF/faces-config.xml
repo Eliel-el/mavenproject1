@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<navigation-rule>
+    <from-view-id>/index.xhtml</from-view-id>
+
+    <!-- Navigation vers home -->
+    <navigation-case>
+        <from-outcome>home</from-outcome>
+        <to-view-id>/home.xhtml</to-view-id>
+        <redirect/>
+    </navigation-case>
+
+    <!-- Navigation vers lieu -->
+    <navigation-case>
+        <from-outcome>lieu</from-outcome>
+        <to-view-id>/lieu.xhtml</to-view-id>
+        <redirect/>
+    </navigation-case>
+
+</navigation-rule>
